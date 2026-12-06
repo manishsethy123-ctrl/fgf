@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6efe4">
+<title>Rajesh Photography | Cinematic, Wedding and Pre-wedding Photography</title>
+<meta name="description" content="Rajesh Photography by Rajesh Sethy. Cinematic, traditional, pre-wedding and wedding photography.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- OPENING CAMERA SCREEN -->
+<div id="loader" aria-label="Loading">
+  <div class="half lf"></div><div class="half rt"></div>
+  <div class="vf">
+    <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+    <div class="rec"><b></b> REC <span id="tc">00:00:00:00</span></div>
+    <div class="info">ISO 100 &nbsp; f/1.8 &nbsp; 1/50</div>
+    <div class="frames">FRAME <span id="cnt">000</span></div>
+  </div>
+  <div class="lens">
+    <svg viewBox="0 0 300 300" aria-hidden="true">
+      <circle cx="150" cy="150" r="140" class="ring"/>
+      <g class="ticks"></g>
+      <circle cx="150" cy="150" r="104" class="ring thin"/>
+      <g class="iris">
+        <path d="M150 150 L150 56 L218 84Z"/><path d="M150 150 L218 84 L246 150Z"/>
+        <path d="M150 150 L246 150 L218 216Z"/><path d="M150 150 L218 216 L150 244Z"/>
+        <path d="M150 150 L150 244 L82 216Z"/><path d="M150 150 L82 216 L54 150Z"/>
+        <path d="M150 150 L54 150 L82 84Z"/><path d="M150 150 L82 84 L150 56Z"/>
+      </g>
+      <circle cx="150" cy="150" r="46" class="glass"/>
+      <circle cx="132" cy="132" r="7" class="glint"/>
+    </svg>
+    <div class="ttl" id="ttl"><span>Rajesh</span><span>Photography</span></div>
+  </div>
+</div>
+<div id="flash"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">Rajesh Photography</a>
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  <nav id="nav"><a href="#services">Services</a><a href="#works">Works</a><a href="#owner">Owner</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+    <p class="kick">Wedding · Pre-wedding · Cinematic · Traditional</p>
+  <h1>Every page tells<br>your love story</h1>
+  <p class="sub">Photography and film by Rajesh Sethy, for the days you never want to forget.</p>
+  <div class="cta"><a class="btn" href="#works">View the work</a><a class="btn ghost" href="#contact">Book a shoot</a></div>
+  
+</section>
+
+<section id="services" class="wrap">
+  <h2>What we capture</h2>
+  <ul class="svc">
+    <li><h3>Cinematic</h3><p>Film-style stills and videos with story, mood and colour grading.</p></li>
+    <li><h3>Traditional</h3><p>Classic portraits and family albums that look right for generations.</p></li>
+    <li><h3>Pre-wedding</h3><p>Couple shoots at the places you love, relaxed and natural.</p></li>
+    <li><h3>Wedding</h3><p>Every ritual, every guest, every small moment from morning to farewell.</p></li>
+    <li><h3>Everything else</h3><p>Engagements, birthdays, baby shoots, events and products.</p></li>
+  </ul>
+</section>
+
+<section id="works" class="wrap">
+  <h2>Our album</h2>
+  <div class="tabs">
+    <button class="on" data-f="all">All</button><button data-f="cinematic">Cinematic</button>
+    <button data-f="traditional">Traditional</button><button data-f="prewedding">Pre-wedding</button><button data-f="wedding">Wedding</button><button data-f="photo">Photos</button><button data-f="video">Videos</button>
+  </div>
+  <!--
+    HOW TO ADD YOUR OWN WORK
+    Photo: set data-src="photos/name.jpg" and add style="background-image:url(photos/name.jpg)" (the small picture shown in the strip).
+    Video: set data-t="video" and data-src="videos/name.mp4" (or a YouTube link like https://youtu.be/XXXX).
+           Optional cover: style="background-image:url(photos/cover.jpg)".
+    Tapping any item opens it full screen.
+  -->
+  <div class="film" id="film">
+    <figure data-c="cinematic" data-t="photo" data-src="" class="g1" tabindex="0" role="button" aria-label="Open cinematic photo"><figcaption>Cinematic</figcaption></figure>
+    <figure data-c="wedding" data-t="video" data-src="" class="g2" tabindex="0" role="button" aria-label="Open wedding video"><figcaption>Wedding video</figcaption></figure>
+    <figure data-c="prewedding" data-t="photo" data-src="" class="g3" tabindex="0" role="button" aria-label="Open pre-wedding photo"><figcaption>Pre-wedding</figcaption></figure>
+    <figure data-c="traditional" data-t="photo" data-src="" class="g4" tabindex="0" role="button" aria-label="Open traditional photo"><figcaption>Traditional</figcaption></figure>
+    <figure data-c="wedding" data-t="photo" data-src="" class="g5" tabindex="0" role="button" aria-label="Open wedding photo"><figcaption>Wedding</figcaption></figure>
+    <figure data-c="cinematic" data-t="video" data-src="" class="g6" tabindex="0" role="button" aria-label="Open cinematic video"><figcaption>Cinematic video</figcaption></figure>
+    <figure data-c="prewedding" data-t="video" data-src="" class="g7" tabindex="0" role="button" aria-label="Open pre-wedding video"><figcaption>Pre-wedding video</figcaption></figure>
+    <figure data-c="traditional" data-t="photo" data-src="" class="g8" tabindex="0" role="button" aria-label="Open traditional photo"><figcaption>Traditional</figcaption></figure>
+  </div>
+  </section>
+
+<section id="owner" class="wrap owner">
+  <div class="portrait">
+    <span>RS</span>
+    <img src="photos/rajesh.jpg" alt="Rajesh Sethy, owner of Rajesh Photography" onerror="this.remove()">
+  </div>
+  <div>
+    <h2>Behind the lens</h2>
+    <h3>Rajesh Sethy</h3>
+    <p class="role">Owner and lead photographer</p>
+    <p>Rajesh started Rajesh Photography to give every family and couple pictures they are proud to show. He shoots every style himself, from cinematic wedding films to traditional portraits, and stays with you from the first call to the final album.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's book your date</h2>
+  <p>Call or message Rajesh to talk about your shoot.</p>
+  <a href="tel:+910000000000">+91 00000 00000</a>
+  <a href="mailto:hello@example.com">hello@example.com</a>
+</section>
+</main>
+<div class="callbar"><a href="tel:+910000000000">Call now</a><a href="https://wa.me/910000000000" class="wa">WhatsApp</a></div>
+<footer>© <span id="yr"></span> Rajesh Photography · Owner: Rajesh Sethy</footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Viewer" hidden>
+  <button class="lb-x" id="lbx" aria-label="Close">×</button>
+  <button class="lb-n prev" id="lbp" aria-label="Previous">‹</button>
+  <div class="lb-stage" id="lbs"></div>
+  <button class="lb-n next" id="lbn" aria-label="Next">›</button>
+  <p class="lb-cap" id="lbc"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
